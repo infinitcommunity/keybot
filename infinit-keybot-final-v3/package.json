@@ -1,0 +1,14 @@
+{
+  "name": "infinit-key-bot-final",
+  "version": "3.0.0",
+  "description": "Bot Discord premium de geração de keys com painéis por produto, slash setup e estoque TXT",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5"
+  }
+}

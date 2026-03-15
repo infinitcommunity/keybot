@@ -1,0 +1,422 @@
+[
+  {
+    "id": "produto-01",
+    "name": "Produto 01",
+    "emoji": "💎",
+    "description": "Renomeie este produto pelo painel admin (slot 01)",
+    "plans": [
+      {
+        "key": "daily",
+        "label": "Diário"
+      },
+      {
+        "key": "weekly",
+        "label": "Semanal"
+      },
+      {
+        "key": "monthly",
+        "label": "Mensal"
+      },
+      {
+        "key": "lifetime",
+        "label": "Lifetime"
+      }
+    ],
+    "requiredRoleId": "",
+    "panelMessageId": "",
+    "panelChannelId": "",
+    "supportText": "Abra ticket com a equipe se precisar de suporte."
+  },
+  {
+    "id": "produto-02",
+    "name": "Produto 02",
+    "emoji": "🎬",
+    "description": "Renomeie este produto pelo painel admin (slot 02)",
+    "plans": [
+      {
+        "key": "daily",
+        "label": "Diário"
+      },
+      {
+        "key": "weekly",
+        "label": "Semanal"
+      },
+      {
+        "key": "monthly",
+        "label": "Mensal"
+      },
+      {
+        "key": "lifetime",
+        "label": "Lifetime"
+      }
+    ],
+    "requiredRoleId": "",
+    "panelMessageId": "",
+    "panelChannelId": "",
+    "supportText": "Abra ticket com a equipe se precisar de suporte."
+  },
+  {
+    "id": "produto-03",
+    "name": "Produto 03",
+    "emoji": "⚡",
+    "description": "Renomeie este produto pelo painel admin (slot 03)",
+    "plans": [
+      {
+        "key": "daily",
+        "label": "Diário"
+      },
+      {
+        "key": "weekly",
+        "label": "Semanal"
+      },
+      {
+        "key": "monthly",
+        "label": "Mensal"
+      },
+      {
+        "key": "lifetime",
+        "label": "Lifetime"
+      }
+    ],
+    "requiredRoleId": "",
+    "panelMessageId": "",
+    "panelChannelId": "",
+    "supportText": "Abra ticket com a equipe se precisar de suporte."
+  },
+  {
+    "id": "produto-04",
+    "name": "Produto 04",
+    "emoji": "🧠",
+    "description": "Renomeie este produto pelo painel admin (slot 04)",
+    "plans": [
+      {
+        "key": "daily",
+        "label": "Diário"
+      },
+      {
+        "key": "weekly",
+        "label": "Semanal"
+      },
+      {
+        "key": "monthly",
+        "label": "Mensal"
+      },
+      {
+        "key": "lifetime",
+        "label": "Lifetime"
+      }
+    ],
+    "requiredRoleId": "",
+    "panelMessageId": "",
+    "panelChannelId": "",
+    "supportText": "Abra ticket com a equipe se precisar de suporte."
+  },
+  {
+    "id": "produto-05",
+    "name": "Produto 05",
+    "emoji": "🔥",
+    "description": "Renomeie este produto pelo painel admin (slot 05)",
+    "plans": [
+      {
+        "key": "daily",
+        "label": "Diário"
+      },
+      {
+        "key": "weekly",
+        "label": "Semanal"
+      },
+      {
+        "key": "monthly",
+        "label": "Mensal"
+      },
+      {
+        "key": "lifetime",
+        "label": "Lifetime"
+      }
+    ],
+    "requiredRoleId": "",
+    "panelMessageId": "",
+    "panelChannelId": "",
+    "supportText": "Abra ticket com a equipe se precisar de suporte."
+  },
+  {
+    "id": "produto-06",
+    "name": "Produto 06",
+    "emoji": "🛡️",
+    "description": "Renomeie este produto pelo painel admin (slot 06)",
+    "plans": [
+      {
+        "key": "daily",
+        "label": "Diário"
+      },
+      {
+        "key": "weekly",
+        "label": "Semanal"
+      },
+      {
+        "key": "monthly",
+        "label": "Mensal"
+      },
+      {
+        "key": "lifetime",
+        "label": "Lifetime"
+      }
+    ],
+    "requiredRoleId": "",
+    "panelMessageId": "",
+    "panelChannelId": "",
+    "supportText": "Abra ticket com a equipe se precisar de suporte."
+  },
+  {
+    "id": "produto-07",
+    "name": "Produto 07",
+    "emoji": "🚀",
+    "description": "Renomeie este produto pelo painel admin (slot 07)",
+    "plans": [
+      {
+        "key": "daily",
+        "label": "Diário"
+      },
+      {
+        "key": "weekly",
+        "label": "Semanal"
+      },
+      {
+        "key": "monthly",
+        "label": "Mensal"
+      },
+      {
+        "key": "lifetime",
+        "label": "Lifetime"
+      }
+    ],
+    "requiredRoleId": "",
+    "panelMessageId": "",
+    "panelChannelId": "",
+    "supportText": "Abra ticket com a equipe se precisar de suporte."
+  },
+  {
+    "id": "produto-08",
+    "name": "Produto 08",
+    "emoji": "🎯",
+    "description": "Renomeie este produto pelo painel admin (slot 08)",
+    "plans": [
+      {
+        "key": "daily",
+        "label": "Diário"
+      },
+      {
+        "key": "weekly",
+        "label": "Semanal"
+      },
+      {
+        "key": "monthly",
+        "label": "Mensal"
+      },
+      {
+        "key": "lifetime",
+        "label": "Lifetime"
+      }
+    ],
+    "requiredRoleId": "",
+    "panelMessageId": "",
+    "panelChannelId": "",
+    "supportText": "Abra ticket com a equipe se precisar de suporte."
+  },
+  {
+    "id": "produto-09",
+    "name": "Produto 09",
+    "emoji": "🌌",
+    "description": "Renomeie este produto pelo painel admin (slot 09)",
+    "plans": [
+      {
+        "key": "daily",
+        "label": "Diário"
+      },
+      {
+        "key": "weekly",
+        "label": "Semanal"
+      },
+      {
+        "key": "monthly",
+        "label": "Mensal"
+      },
+      {
+        "key": "lifetime",
+        "label": "Lifetime"
+      }
+    ],
+    "requiredRoleId": "",
+    "panelMessageId": "",
+    "panelChannelId": "",
+    "supportText": "Abra ticket com a equipe se precisar de suporte."
+  },
+  {
+    "id": "produto-10",
+    "name": "Produto 10",
+    "emoji": "🎥",
+    "description": "Renomeie este produto pelo painel admin (slot 10)",
+    "plans": [
+      {
+        "key": "daily",
+        "label": "Diário"
+      },
+      {
+        "key": "weekly",
+        "label": "Semanal"
+      },
+      {
+        "key": "monthly",
+        "label": "Mensal"
+      },
+      {
+        "key": "lifetime",
+        "label": "Lifetime"
+      }
+    ],
+    "requiredRoleId": "",
+    "panelMessageId": "",
+    "panelChannelId": "",
+    "supportText": "Abra ticket com a equipe se precisar de suporte."
+  },
+  {
+    "id": "produto-11",
+    "name": "Produto 11",
+    "emoji": "🧩",
+    "description": "Renomeie este produto pelo painel admin (slot 11)",
+    "plans": [
+      {
+        "key": "daily",
+        "label": "Diário"
+      },
+      {
+        "key": "weekly",
+        "label": "Semanal"
+      },
+      {
+        "key": "monthly",
+        "label": "Mensal"
+      },
+      {
+        "key": "lifetime",
+        "label": "Lifetime"
+      }
+    ],
+    "requiredRoleId": "",
+    "panelMessageId": "",
+    "panelChannelId": "",
+    "supportText": "Abra ticket com a equipe se precisar de suporte."
+  },
+  {
+    "id": "produto-12",
+    "name": "Produto 12",
+    "emoji": "💠",
+    "description": "Renomeie este produto pelo painel admin (slot 12)",
+    "plans": [
+      {
+        "key": "daily",
+        "label": "Diário"
+      },
+      {
+        "key": "weekly",
+        "label": "Semanal"
+      },
+      {
+        "key": "monthly",
+        "label": "Mensal"
+      },
+      {
+        "key": "lifetime",
+        "label": "Lifetime"
+      }
+    ],
+    "requiredRoleId": "",
+    "panelMessageId": "",
+    "panelChannelId": "",
+    "supportText": "Abra ticket com a equipe se precisar de suporte."
+  },
+  {
+    "id": "produto-13",
+    "name": "Produto 13",
+    "emoji": "🪄",
+    "description": "Renomeie este produto pelo painel admin (slot 13)",
+    "plans": [
+      {
+        "key": "daily",
+        "label": "Diário"
+      },
+      {
+        "key": "weekly",
+        "label": "Semanal"
+      },
+      {
+        "key": "monthly",
+        "label": "Mensal"
+      },
+      {
+        "key": "lifetime",
+        "label": "Lifetime"
+      }
+    ],
+    "requiredRoleId": "",
+    "panelMessageId": "",
+    "panelChannelId": "",
+    "supportText": "Abra ticket com a equipe se precisar de suporte."
+  },
+  {
+    "id": "produto-14",
+    "name": "Produto 14",
+    "emoji": "🟣",
+    "description": "Renomeie este produto pelo painel admin (slot 14)",
+    "plans": [
+      {
+        "key": "daily",
+        "label": "Diário"
+      },
+      {
+        "key": "weekly",
+        "label": "Semanal"
+      },
+      {
+        "key": "monthly",
+        "label": "Mensal"
+      },
+      {
+        "key": "lifetime",
+        "label": "Lifetime"
+      }
+    ],
+    "requiredRoleId": "",
+    "panelMessageId": "",
+    "panelChannelId": "",
+    "supportText": "Abra ticket com a equipe se precisar de suporte."
+  },
+  {
+    "id": "produto-15",
+    "name": "Produto 15",
+    "emoji": "✨",
+    "description": "Renomeie este produto pelo painel admin (slot 15)",
+    "plans": [
+      {
+        "key": "daily",
+        "label": "Diário"
+      },
+      {
+        "key": "weekly",
+        "label": "Semanal"
+      },
+      {
+        "key": "monthly",
+        "label": "Mensal"
+      },
+      {
+        "key": "lifetime",
+        "label": "Lifetime"
+      }
+    ],
+    "requiredRoleId": "",
+    "panelMessageId": "",
+    "panelChannelId": "",
+    "supportText": "Abra ticket com a equipe se precisar de suporte."
+  }
+]
